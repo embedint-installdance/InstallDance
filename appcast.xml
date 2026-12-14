@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>InstallDance</title>
+    <item>
+      <title>Version 1.4</title>
+      <pubDate>Sun, 13 Dec 2026 23:00:11 -0600</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>InstallDance now keeps itself up to date.</p>
+<ul>
+<li>It checks for a new version once a day and asks before installing it.</li>
+<li>Check for Updates… in the menu, or in Settings › About, checks right away.</li>
+<li>Settings › General can turn the daily check off, or let updates install without asking.</li>
+<li>Settings › About links to InstallDance's page on GitHub.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/embedint-installdance/InstallDance/releases/download/v1.4/InstallDance-1.4.dmg" length="3143807" type="application/octet-stream" sparkle:edSignature="JC8vPwGswZ5O/Af71Vvi7Ikg8we/kYxcvAyj/SeJvGIR9fcA7ZmsakcmVrSqEFNIs/DBm3HOd4Y01jMIdVA4BA=="/>
+    </item>
+  </channel>
+</rss>
