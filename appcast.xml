@@ -3,6 +3,15 @@
   <channel>
     <title>InstallDance</title>
     <item>
+      <title>Version 1.5</title>
+      <pubDate>Sun, 13 Dec 2026 23:08:28 -0600</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The menu bar menu is tidier: only Settings… keeps its icon.</p>]]></description>
+      <enclosure url="https://github.com/embedint-installdance/InstallDance/releases/download/v1.5/InstallDance-1.5.dmg" length="3144419" type="application/octet-stream" sparkle:edSignature="nauqZHc9o0v24GCRi7eLCIVQTYhn25eZKX97vqzRJNdDQ1AycYIh7vY01WptSs+NmehGOxUs12OYXywiWVl2Ag=="/>
+    </item>
+    <item>
       <title>Version 1.4</title>
       <pubDate>Sun, 13 Dec 2026 23:00:11 -0600</pubDate>
       <sparkle:version>5</sparkle:version>
