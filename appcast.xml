@@ -3,6 +3,17 @@
   <channel>
     <title>InstallDance</title>
     <item>
+      <title>Version 1.7</title>
+      <pubDate>Tue, 15 Dec 2026 09:31:42 -0600</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>When a disk holds an installer (&quot;Install Foo&quot;, &quot;Foo Setup&quot;), InstallDance now runs it instead of copying it to Applications, and ejects the disk once it finishes.</p>
+<p>When a disk holds several things, such as the app, its installer, and an uninstaller, the panel lists them so you can choose. An uninstaller is never the default.</p>
+<p>The offer panel has an Eject button (⌘E). It puts the disk away without installing anything, and moves the disk image to the Trash if that setting is on. Not now still leaves the disk mounted.</p>]]></description>
+      <enclosure url="https://github.com/embedint-installdance/InstallDance/releases/download/v1.7/InstallDance-1.7.dmg" length="3190959" type="application/octet-stream" sparkle:edSignature="9YrYdX3zeZ+KMtDJV78OxoKid4+Zo6pA19LgMjHXeh3nKgOluKWO0SW9e4trIwj7xu+oUrXWt63dG6JEC6ZLBA=="/>
+    </item>
+    <item>
       <title>Version 1.5</title>
       <pubDate>Sun, 13 Dec 2026 23:08:28 -0600</pubDate>
       <sparkle:version>6</sparkle:version>
