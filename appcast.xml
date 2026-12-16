@@ -12,40 +12,5 @@
 <p>InstallDance has a new app identifier, com.embedint.installdance. Your update settings come across, and so does Open at login. macOS may ask once more to allow InstallDance's notifications, and System Settings may list InstallDance twice under Login Items. Both entries open the same app.</p>]]></description>
       <enclosure url="https://github.com/embedint-installdance/InstallDance/releases/download/v1.8/InstallDance-1.8.dmg" length="3194723" type="application/octet-stream" sparkle:edSignature="2/MrptO/T93yWY+q54qd1blX+aR+BzrxIMQ3pNADm2ON6veJ4i0ESqmGo/XhQgVG+Wsl864f2IJRhIsl7+40Cw=="/>
     </item>
-    <item>
-      <title>Version 1.7</title>
-      <pubDate>Tue, 15 Dec 2026 09:31:42 -0600</pubDate>
-      <sparkle:version>8</sparkle:version>
-      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>When a disk holds an installer (&quot;Install Foo&quot;, &quot;Foo Setup&quot;), InstallDance now runs it instead of copying it to Applications, and ejects the disk once it finishes.</p>
-<p>When a disk holds several things, such as the app, its installer, and an uninstaller, the panel lists them so you can choose. An uninstaller is never the default.</p>
-<p>The offer panel has an Eject button (⌘E). It puts the disk away without installing anything, and moves the disk image to the Trash if that setting is on. Not now still leaves the disk mounted.</p>]]></description>
-      <enclosure url="https://github.com/embedint-installdance/InstallDance/releases/download/v1.7/InstallDance-1.7.dmg" length="3190959" type="application/octet-stream" sparkle:edSignature="9YrYdX3zeZ+KMtDJV78OxoKid4+Zo6pA19LgMjHXeh3nKgOluKWO0SW9e4trIwj7xu+oUrXWt63dG6JEC6ZLBA=="/>
-    </item>
-    <item>
-      <title>Version 1.5</title>
-      <pubDate>Sun, 13 Dec 2026 23:08:28 -0600</pubDate>
-      <sparkle:version>6</sparkle:version>
-      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>The menu bar menu is tidier: only Settings… keeps its icon.</p>]]></description>
-      <enclosure url="https://github.com/embedint-installdance/InstallDance/releases/download/v1.5/InstallDance-1.5.dmg" length="3144419" type="application/octet-stream" sparkle:edSignature="nauqZHc9o0v24GCRi7eLCIVQTYhn25eZKX97vqzRJNdDQ1AycYIh7vY01WptSs+NmehGOxUs12OYXywiWVl2Ag=="/>
-    </item>
-    <item>
-      <title>Version 1.4</title>
-      <pubDate>Sun, 13 Dec 2026 23:00:11 -0600</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>InstallDance now keeps itself up to date.</p>
-<ul>
-<li>It checks for a new version once a day and asks before installing it.</li>
-<li>Check for Updates… in the menu, or in Settings › About, checks right away.</li>
-<li>Settings › General can turn the daily check off, or let updates install without asking.</li>
-<li>Settings › About links to InstallDance's page on GitHub.</li>
-</ul>]]></description>
-      <enclosure url="https://github.com/embedint-installdance/InstallDance/releases/download/v1.4/InstallDance-1.4.dmg" length="3143807" type="application/octet-stream" sparkle:edSignature="JC8vPwGswZ5O/Af71Vvi7Ikg8we/kYxcvAyj/SeJvGIR9fcA7ZmsakcmVrSqEFNIs/DBm3HOd4Y01jMIdVA4BA=="/>
-    </item>
   </channel>
 </rss>
