@@ -3,6 +3,16 @@
   <channel>
     <title>InstallDance</title>
     <item>
+      <title>Version 1.8</title>
+      <pubDate>Wed, 16 Dec 2026 10:04:59 -0600</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The download no longer carries a folder path from the Mac it was built on. Earlier disk images recorded it in the window layout file Finder keeps on the disk.</p>
+<p>InstallDance has a new app identifier, com.embedint.installdance. Your update settings come across, and so does Open at login. macOS may ask once more to allow InstallDance's notifications, and System Settings may list InstallDance twice under Login Items. Both entries open the same app.</p>]]></description>
+      <enclosure url="https://github.com/embedint-installdance/InstallDance/releases/download/v1.8/InstallDance-1.8.dmg" length="3194723" type="application/octet-stream" sparkle:edSignature="2/MrptO/T93yWY+q54qd1blX+aR+BzrxIMQ3pNADm2ON6veJ4i0ESqmGo/XhQgVG+Wsl864f2IJRhIsl7+40Cw=="/>
+    </item>
+    <item>
       <title>Version 1.7</title>
       <pubDate>Tue, 15 Dec 2026 09:31:42 -0600</pubDate>
       <sparkle:version>8</sparkle:version>
